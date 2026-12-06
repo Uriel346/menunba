@@ -1,0 +1,136 @@
+body{
+    background: linear-gradient(135deg, #ffe3c4);
+}
+.header{
+    background-color: #3b94ee;
+    color: rgb(224, 144, 24);
+    padding: 30px;
+    text-align: center;
+}
+nav{
+    background-color: #f7a800;
+    padding: 10px 0;
+    text-align: center;
+}
+nav a{
+    background-color: #e97e04d2;
+    text-decoration: none;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    color: rgb(255, 255,255);
+}
+section{
+    padding: 30px;
+    background-color: rgb(255,255,255);
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #0580fa;
+}
+h2{
+    color:#08118f;
+    border-bottom: 2px solid #000308;
+    padding-bottom: 5px;
+}
+footer{
+    background-color: #07a086;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+h1{
+    text-align: center;
+    color: #3340f1;
+}
+.subtitulo{
+    color: red;
+}
+/*tarjeta*/
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+.estadio{
+    width: 100%;
+    height: 200px;
+    display: block;
+    border-radius: 100%; 
+    display: block;
+    object-fit: cover; 
+}
+.tarjeta{ 
+    background-color: #15273f;
+    color: white;
+    width: 300px;
+    height: 590px;
+    margin: 0 auto;
+    margin-top: 40px;
+    text-align: center;
+    padding: 20px 25px;
+    border-radius: 20px;
+}
+.titulo{
+    margin: 30px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    padding-bottom: 10px ;
+    color: #3340f1;
+}
+.parrafo{
+    color: #99b0d4;
+}
+.boton{
+    display: block;
+    margin: 0 auto;
+    background-color: white;
+    color:#6aabff;
+    text-decoration: none;
+    margin-top: 20px;
+    padding:15px 0 ;
+    width: 80%;
+    font-weight: bold;
+    border-radius: 20px;
+}
+/*botones*/
+
+.btn1{
+    text-decoration: none;
+    background-color: rgb(236, 151, 40);
+    border-radius: 20px;
+    color: white;
+    padding: 1.2rem 3rem;
+    transition: 6s;
+    display: inline-block;
+}
+.btn1:hover{ 
+    background-color: rgb(250, 150, 0);
+    color: rgb(0, 0, 0);
+    transform: scale(1.1); 
+}
+P{
+    font-variant: small-caps;
+    display: flex;
+    flex-wrap: wrap;
+    flex: 1;
+} 
+li{
+    text-decoration: overline;
+}
+/*imagenes*/
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+/*videos*/
+.contenedor-video video{
+    width: 600px;
+    height:500px;
+    border-radius: 10px;
+    border: 5px solid hwb(219 36% 7%);
+}
